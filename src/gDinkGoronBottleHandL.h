@@ -1,0 +1,19 @@
+#ifndef GDINKGORONBOTTLEHANDL_H
+#define GDINKGORONBOTTLEHANDL_H
+
+#include "ultra64.h"
+#include "global.h"
+
+extern u64 gDinkGoronBottleHandL_object_torch2Tex_0041C0_rgba16_png_001_rgba16[];
+extern Vtx gDinkGoronBottleHandL_gDinkGoronBottleHandL_mesh_layer_Opaque_vtx_cull[8];
+extern Vtx gDinkGoronBottleHandL_gDinkGoronBottleHandL_mesh_layer_Opaque_vtx_0[89];
+extern Gfx gDinkGoronBottleHandL_gDinkGoronBottleHandL_mesh_layer_Opaque_tri_0[];
+extern Vtx gDinkGoronBottleHandL_gDinkGoronBottleHandL_mesh_layer_Opaque_vtx_1[21];
+extern Gfx gDinkGoronBottleHandL_gDinkGoronBottleHandL_mesh_layer_Opaque_tri_1[];
+extern Gfx mat_gDinkGoronBottleHandL_Dink_NOCULL_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkGoronBottleHandL_Dink_NOCULL_f3d_layerOpaque[];
+extern Gfx mat_gDinkGoronBottleHandL_Dink_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkGoronBottleHandL_Dink_f3d_layerOpaque[];
+extern Gfx gDinkGoronBottleHandL[];
+
+#endif

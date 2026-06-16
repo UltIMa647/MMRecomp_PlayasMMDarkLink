@@ -1,0 +1,21 @@
+#ifndef GDINKNUTSPADOPENING_H
+#define GDINKNUTSPADOPENING_H
+
+#include "ultra64.h"
+#include "global.h"
+
+extern u64 gDinkNutsPadOpening_tex_0042B0_ci8_png_003_ci8[];
+extern u64 gDinkNutsPadOpening_tex_0042B0_ci8_png_003_pal_rgba16[];
+extern u64 gDinkNutsPadOpening_object_torch2Tex_0041C0_rgba16_png_001_rgba16[];
+extern Vtx gDinkNutsPadOpening_gDinkNutsPadOpening_mesh_layer_Opaque_vtx_cull[8];
+extern Vtx gDinkNutsPadOpening_gDinkNutsPadOpening_mesh_layer_Opaque_vtx_0[8];
+extern Gfx gDinkNutsPadOpening_gDinkNutsPadOpening_mesh_layer_Opaque_tri_0[];
+extern Vtx gDinkNutsPadOpening_gDinkNutsPadOpening_mesh_layer_Opaque_vtx_1[69];
+extern Gfx gDinkNutsPadOpening_gDinkNutsPadOpening_mesh_layer_Opaque_tri_1[];
+extern Gfx mat_gDinkNutsPadOpening_f3dlite_material_087_layerOpaque[];
+extern Gfx mat_revert_gDinkNutsPadOpening_f3dlite_material_087_layerOpaque[];
+extern Gfx mat_gDinkNutsPadOpening_Dink_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkNutsPadOpening_Dink_f3d_layerOpaque[];
+extern Gfx gDinkNutsPadOpening[];
+
+#endif

@@ -1,0 +1,14 @@
+#ifndef GDINKZORABOOMERANGR_H
+#define GDINKZORABOOMERANGR_H
+
+#include "ultra64.h"
+
+extern u64 gDinkZoraBoomerangR_object_torch2Tex_0041C0_rgba16_png_001_rgba16[];
+extern Vtx gDinkZoraBoomerangR_gDinkZoraBoomerangR_mesh_layer_Opaque_vtx_cull[8];
+extern Vtx gDinkZoraBoomerangR_gDinkZoraBoomerangR_mesh_layer_Opaque_vtx_0[92];
+extern Gfx gDinkZoraBoomerangR_gDinkZoraBoomerangR_mesh_layer_Opaque_tri_0[];
+extern Gfx mat_gDinkZoraBoomerangR_Dink_projectilesafe_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkZoraBoomerangR_Dink_projectilesafe_f3d_layerOpaque[];
+extern Gfx gDinkZoraBoomerangR[];
+
+#endif

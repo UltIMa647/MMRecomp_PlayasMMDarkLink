@@ -1,0 +1,186 @@
+#include "gDinkBlade3.h"
+
+u64 gDinkBlade3_object_torch2Tex_0041C0_rgba16_png_001_rgba16[] = {
+	0x0001000100010001, 0x0001000100010001, 0x0001000100010001, 0x0001000100010001, 0x0001000100010001, 0x0001000100010001, 0x0001000100010001, 0x0001000100010001, 
+	0x0001000100010001, 0x0001000108431085, 0x1087000100010001, 0x0001000100010001, 0x0001000100010001, 0x084531d15319639f, 0x639f52d9214b0041, 0x0001000100010001, 
+	0x0001000100010885, 0x4a978465bdefce73, 0xd6b5adad74233a13, 0x0001000100010001, 0x00010001000131d1, 0x8ca5d6b5ffffffff, 0xfffff7bdce737c23, 0x298d000100010001, 
+	0x0001000108435b5d, 0xc631ffffffffffff, 0xffffffffffffbdef, 0x4ad7084300010001, 0x0001000118c973e1, 0xdef7ffffffffffff, 0xffffffffffffd6b5, 0x639d108500010001, 
+	0x0001000118c96be1, 0xdef7ffffffffffff, 0xffffffffffffd6b5, 0x635d108700010001, 0x000100011085635d, 0xce73ffffffffffff, 0xffffffffffffbdef, 0x5319084300010001, 
+	0x0001000100013a13, 0x8ce7def7ffffffff, 0xffffffffd6b584a5, 0x31cf000100010001, 0x00010001000110c7, 0x52d994e9ce73def7, 0xd6b5ce738ca74297, 0x0885000100010001, 
+	0x0001000100010001, 0x10873a135b5d6be1, 0x7c235b5b3a111085, 0x0001000100010001, 0x0001000100010001, 0x0001000118c92109, 0x190910c700010001, 0x0001000100010001, 
+	0x0001000100010001, 0x0001000100010001, 0x0001000100010001, 0x0001000100010001, 0x0001000100010001, 0x0001000100010001, 0x0001000100010001, 0x0001000100010001, 
+	
+};
+
+Vtx gDinkBlade3_gDinkBlade3_mesh_layer_Opaque_vtx_cull[8] = {
+	{{ {426, 67, -41}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {426, 67, 83}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {426, 395, 83}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {426, 395, -41}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {3348, 67, -41}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {3348, 67, 83}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {3348, 395, 83}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {3348, 395, -41}, 0, {0, 0}, {0, 0, 0, 0} }},
+};
+
+Vtx gDinkBlade3_gDinkBlade3_mesh_layer_Opaque_vtx_0[36] = {
+	{{ {1841, 67, 34}, 0, {563, 78}, {3, 129, 9, 138} }},
+	{{ {1429, 224, -41}, 0, {287, 349}, {0, 245, 129, 138} }},
+	{{ {2237, 226, -19}, 0, {294, -248}, {3, 246, 129, 134} }},
+	{{ {426, 225, -22}, 0, {280, 1012}, {23, 246, 132, 108} }},
+	{{ {1429, 224, -41}, 0, {287, 349}, {0, 245, 129, 138} }},
+	{{ {1000, 92, 31}, 0, {515, 634}, {250, 130, 11, 148} }},
+	{{ {2237, 232, 68}, 0, {294, -248}, {3, 10, 127, 58} }},
+	{{ {3348, 229, 22}, 0, {301, -919}, {127, 0, 250, 58} }},
+	{{ {2633, 363, 12}, 0, {69, -446}, {13, 126, 244, 58} }},
+	{{ {3348, 229, 22}, 0, {301, -919}, {127, 0, 250, 58} }},
+	{{ {2633, 94, 32}, 0, {523, -446}, {13, 130, 7, 126} }},
+	{{ {2237, 226, -19}, 0, {294, -248}, {3, 246, 129, 134} }},
+	{{ {1000, 374, 10}, 0, {38, 633}, {249, 126, 246, 58} }},
+	{{ {426, 232, 64}, 0, {280, 1012}, {24, 9, 124, 58} }},
+	{{ {1429, 233, 83}, 0, {287, 349}, {0, 9, 127, 58} }},
+	{{ {1841, 395, 9}, 0, {10, 77}, {3, 127, 245, 58} }},
+	{{ {1429, 233, 83}, 0, {287, 349}, {0, 9, 127, 58} }},
+	{{ {2237, 232, 68}, 0, {294, -248}, {3, 10, 127, 58} }},
+	{{ {1000, 374, 10}, 0, {245, 1448}, {249, 126, 246, 58} }},
+	{{ {1429, 224, -41}, 0, {69, 1109}, {0, 245, 129, 138} }},
+	{{ {426, 225, -22}, 0, {-8, 1908}, {23, 246, 132, 108} }},
+	{{ {1841, 395, 9}, 0, {339, 778}, {3, 127, 245, 58} }},
+	{{ {2237, 226, -19}, 0, {139, 390}, {3, 246, 129, 134} }},
+	{{ {1429, 224, -41}, 0, {69, 1109}, {0, 245, 129, 138} }},
+	{{ {2633, 363, 12}, 0, {355, 148}, {13, 126, 244, 58} }},
+	{{ {3348, 229, 22}, 0, {217, -418}, {127, 0, 250, 58} }},
+	{{ {2237, 226, -19}, 0, {139, 390}, {3, 246, 129, 134} }},
+	{{ {2237, 232, 68}, 0, {139, 390}, {3, 10, 127, 58} }},
+	{{ {2633, 94, 32}, 0, {-30, 154}, {13, 130, 7, 126} }},
+	{{ {3348, 229, 22}, 0, {217, -418}, {127, 0, 250, 58} }},
+	{{ {2237, 232, 68}, 0, {139, 390}, {3, 10, 127, 58} }},
+	{{ {1429, 233, 83}, 0, {69, 1109}, {0, 9, 127, 58} }},
+	{{ {1841, 67, 34}, 0, {-130, 785}, {3, 129, 9, 138} }},
+	{{ {1000, 92, 31}, 0, {-159, 1454}, {250, 130, 11, 148} }},
+	{{ {1429, 233, 83}, 0, {69, 1109}, {0, 9, 127, 58} }},
+	{{ {426, 232, 64}, 0, {-8, 1908}, {24, 8, 124, 58} }},
+};
+
+Gfx gDinkBlade3_gDinkBlade3_mesh_layer_Opaque_tri_0[] = {
+	gsSPVertex(gDinkBlade3_gDinkBlade3_mesh_layer_Opaque_vtx_0 + 0, 30, 0),
+	gsSP2Triangles(0, 1, 2, 0, 3, 4, 5, 0),
+	gsSP2Triangles(6, 7, 8, 0, 9, 10, 11, 0),
+	gsSP2Triangles(12, 13, 14, 0, 15, 16, 17, 0),
+	gsSP2Triangles(18, 19, 20, 0, 21, 22, 23, 0),
+	gsSP2Triangles(24, 25, 26, 0, 27, 28, 29, 0),
+	gsSPVertex(gDinkBlade3_gDinkBlade3_mesh_layer_Opaque_vtx_0 + 30, 6, 0),
+	gsSP2Triangles(0, 1, 2, 0, 3, 4, 5, 0),
+	gsSPEndDisplayList(),
+};
+
+Vtx gDinkBlade3_gDinkBlade3_mesh_layer_Opaque_vtx_1[36] = {
+	{{ {1841, 67, 34}, 0, {603, -263}, {3, 129, 9, 156} }},
+	{{ {2237, 226, -19}, 0, {1053, -783}, {3, 246, 129, 150} }},
+	{{ {2633, 94, 32}, 0, {729, -1313}, {13, 130, 7, 142} }},
+	{{ {1841, 67, 34}, 0, {603, -263}, {3, 129, 9, 156} }},
+	{{ {1000, 92, 31}, 0, {593, 853}, {250, 130, 11, 170} }},
+	{{ {1429, 224, -41}, 0, {1011, 289}, {0, 245, 129, 156} }},
+	{{ {1000, 92, 31}, 0, {593, 853}, {250, 130, 11, 170} }},
+	{{ {426, 133, 29}, 0, {643, 1615}, {95, 172, 6, 50} }},
+	{{ {426, 225, -22}, 0, {911, 1619}, {23, 246, 132, 118} }},
+	{{ {2633, 363, 12}, 0, {1359, -1309}, {13, 126, 244, 50} }},
+	{{ {1841, 395, 9}, 0, {1371, -259}, {3, 127, 245, 50} }},
+	{{ {2237, 232, 68}, 0, {965, -789}, {3, 10, 127, 50} }},
+	{{ {1841, 395, 9}, 0, {1371, -259}, {3, 127, 245, 50} }},
+	{{ {1000, 374, 10}, 0, {1255, 859}, {249, 126, 246, 50} }},
+	{{ {1429, 233, 83}, 0, {885, 283}, {0, 9, 127, 50} }},
+	{{ {1000, 374, 10}, 0, {1255, 859}, {249, 126, 246, 50} }},
+	{{ {426, 324, 15}, 0, {1091, 1619}, {95, 84, 250, 50} }},
+	{{ {426, 232, 64}, 0, {825, 1615}, {24, 8, 124, 50} }},
+	{{ {2237, 226, -19}, 0, {-125, -1413}, {3, 246, 129, 150} }},
+	{{ {1841, 395, 9}, 0, {239, -913}, {3, 127, 245, 50} }},
+	{{ {2633, 363, 12}, 0, {165, -1937}, {13, 126, 244, 50} }},
+	{{ {1841, 395, 9}, 0, {239, -913}, {3, 127, 245, 50} }},
+	{{ {1429, 224, -41}, 0, {-133, -365}, {0, 245, 129, 156} }},
+	{{ {1000, 374, 10}, 0, {209, 179}, {249, 126, 246, 50} }},
+	{{ {1000, 374, 10}, 0, {209, 179}, {249, 126, 246, 50} }},
+	{{ {426, 225, -22}, 0, {-103, 935}, {23, 246, 132, 118} }},
+	{{ {426, 324, 15}, 0, {121, 925}, {95, 84, 250, 50} }},
+	{{ {2633, 94, 32}, 0, {-357, -1919}, {13, 130, 7, 142} }},
+	{{ {2237, 232, 68}, 0, {-53, -1419}, {3, 10, 127, 50} }},
+	{{ {1841, 67, 34}, 0, {-399, -891}, {3, 129, 9, 156} }},
+	{{ {1841, 67, 34}, 0, {-399, -891}, {3, 129, 9, 156} }},
+	{{ {1429, 233, 83}, 0, {-27, -373}, {0, 9, 127, 50} }},
+	{{ {1000, 92, 31}, 0, {-341, 197}, {250, 130, 11, 170} }},
+	{{ {1000, 92, 31}, 0, {-341, 197}, {250, 130, 11, 170} }},
+	{{ {426, 232, 64}, 0, {-29, 929}, {24, 9, 124, 50} }},
+	{{ {426, 133, 29}, 0, {-251, 939}, {95, 172, 6, 50} }},
+};
+
+Gfx gDinkBlade3_gDinkBlade3_mesh_layer_Opaque_tri_1[] = {
+	gsSPVertex(gDinkBlade3_gDinkBlade3_mesh_layer_Opaque_vtx_1 + 0, 30, 0),
+	gsSP2Triangles(0, 1, 2, 0, 3, 4, 5, 0),
+	gsSP2Triangles(6, 7, 8, 0, 9, 10, 11, 0),
+	gsSP2Triangles(12, 13, 14, 0, 15, 16, 17, 0),
+	gsSP2Triangles(18, 19, 20, 0, 21, 22, 23, 0),
+	gsSP2Triangles(24, 25, 26, 0, 27, 28, 29, 0),
+	gsSPVertex(gDinkBlade3_gDinkBlade3_mesh_layer_Opaque_vtx_1 + 30, 6, 0),
+	gsSP2Triangles(0, 1, 2, 0, 3, 4, 5, 0),
+	gsSPEndDisplayList(),
+};
+
+Gfx mat_gDinkBlade3_Dink_ZZENV_f3d_layerOpaque[] = {
+	gsSPLoadGeometryMode(G_CULL_BACK | G_TEXTURE_GEN | G_LIGHTING | G_SHADE | G_ZBUFFER | G_SHADING_SMOOTH | G_TEXTURE_GEN_LINEAR | G_FOG),
+	gsDPPipeSync(),
+	gsDPSetCombineLERP(TEXEL0, 0, SHADE, 0, 0, 0, 0, TEXEL0, ENVIRONMENT, 0, COMBINED, 0, COMBINED, 0, ENVIRONMENT, 0),
+	gsSPSetOtherMode(G_SETOTHERMODE_H, 4, 20, G_TP_PERSP | G_PM_NPRIMITIVE | G_AD_NOISE | G_TT_NONE | G_TL_TILE | G_CD_MAGICSQ | G_TD_CLAMP | G_CYC_2CYCLE | G_TF_BILERP | G_CK_NONE | G_TC_FILT),
+	gsSPSetOtherMode(G_SETOTHERMODE_L, 0, 32, G_RM_FOG_SHADE_A | G_RM_AA_ZB_OPA_SURF2 | G_ZS_PIXEL | G_AC_NONE),
+	gsSPTexture(8000, 6000, 0, 0, 1),
+	gsDPSetTextureImage(G_IM_FMT_RGBA, G_IM_SIZ_16b_LOAD_BLOCK, 1, gDinkBlade3_object_torch2Tex_0041C0_rgba16_png_001_rgba16),
+	gsDPSetTile(G_IM_FMT_RGBA, G_IM_SIZ_16b_LOAD_BLOCK, 0, 0, 7, 0, G_TX_WRAP | G_TX_NOMIRROR, 0, 0, G_TX_WRAP | G_TX_NOMIRROR, 0, 0),
+	gsDPLoadBlock(7, 0, 0, 255, 512),
+	gsDPSetTile(G_IM_FMT_RGBA, G_IM_SIZ_16b, 4, 0, 0, 0, G_TX_CLAMP | G_TX_NOMIRROR, 4, 4, G_TX_CLAMP | G_TX_NOMIRROR, 4, 3),
+	gsDPSetTileSize(0, 0, 0, 60, 60),
+	gsSPDisplayList(0xC000000),
+	gsSPEndDisplayList(),
+};
+
+Gfx mat_revert_gDinkBlade3_Dink_ZZENV_f3d_layerOpaque[] = {
+	gsDPPipeSync(),
+	gsSPSetOtherMode(G_SETOTHERMODE_L, 0, 32, G_RM_AA_ZB_OPA_SURF2 | G_AC_NONE | G_ZS_PIXEL | G_RM_AA_ZB_OPA_SURF),
+	gsSPEndDisplayList(),
+};
+
+Gfx mat_gDinkBlade3_Dink_f3d_layerOpaque[] = {
+	gsSPLoadGeometryMode(G_CULL_BACK | G_TEXTURE_GEN | G_LIGHTING | G_SHADE | G_ZBUFFER | G_SHADING_SMOOTH | G_TEXTURE_GEN_LINEAR | G_FOG),
+	gsDPPipeSync(),
+	gsDPSetCombineLERP(TEXEL0, 0, SHADE, 0, 0, 0, 0, TEXEL0, PRIMITIVE, 0, COMBINED, 0, COMBINED, 0, ENVIRONMENT, 0),
+	gsSPSetOtherMode(G_SETOTHERMODE_H, 4, 20, G_TP_PERSP | G_PM_NPRIMITIVE | G_AD_NOISE | G_TT_NONE | G_TL_TILE | G_CD_MAGICSQ | G_TD_CLAMP | G_CYC_2CYCLE | G_TF_BILERP | G_CK_NONE | G_TC_FILT),
+	gsSPSetOtherMode(G_SETOTHERMODE_L, 0, 32, G_RM_FOG_SHADE_A | G_RM_AA_ZB_OPA_SURF2 | G_ZS_PIXEL | G_AC_NONE),
+	gsSPTexture(8000, 6000, 0, 0, 1),
+	gsDPSetPrimColor(0, 128, 250, 255, 255, 255),
+	gsDPSetTextureImage(G_IM_FMT_RGBA, G_IM_SIZ_16b_LOAD_BLOCK, 1, gDinkBlade3_object_torch2Tex_0041C0_rgba16_png_001_rgba16),
+	gsDPSetTile(G_IM_FMT_RGBA, G_IM_SIZ_16b_LOAD_BLOCK, 0, 0, 7, 0, G_TX_WRAP | G_TX_NOMIRROR, 0, 0, G_TX_WRAP | G_TX_NOMIRROR, 0, 0),
+	gsDPLoadBlock(7, 0, 0, 255, 512),
+	gsDPSetTile(G_IM_FMT_RGBA, G_IM_SIZ_16b, 4, 0, 0, 0, G_TX_CLAMP | G_TX_NOMIRROR, 4, 4, G_TX_CLAMP | G_TX_NOMIRROR, 4, 3),
+	gsDPSetTileSize(0, 0, 0, 60, 60),
+	gsSPDisplayList(0xC000000),
+	gsSPEndDisplayList(),
+};
+
+Gfx mat_revert_gDinkBlade3_Dink_f3d_layerOpaque[] = {
+	gsDPPipeSync(),
+	gsSPSetOtherMode(G_SETOTHERMODE_L, 0, 32, G_RM_AA_ZB_OPA_SURF2 | G_AC_NONE | G_ZS_PIXEL | G_RM_AA_ZB_OPA_SURF),
+	gsSPEndDisplayList(),
+};
+
+Gfx gDinkBlade3[] = {
+	gsSPClearGeometryMode(G_LIGHTING),
+	gsSPVertex(gDinkBlade3_gDinkBlade3_mesh_layer_Opaque_vtx_cull + 0, 8, 0),
+	gsSPSetGeometryMode(G_LIGHTING),
+	gsSPCullDisplayList(0, 7),
+	gsSPDisplayList(mat_gDinkBlade3_Dink_ZZENV_f3d_layerOpaque),
+	gsSPDisplayList(gDinkBlade3_gDinkBlade3_mesh_layer_Opaque_tri_0),
+	gsSPDisplayList(mat_revert_gDinkBlade3_Dink_ZZENV_f3d_layerOpaque),
+	gsSPDisplayList(mat_gDinkBlade3_Dink_f3d_layerOpaque),
+	gsSPDisplayList(gDinkBlade3_gDinkBlade3_mesh_layer_Opaque_tri_1),
+	gsSPDisplayList(mat_revert_gDinkBlade3_Dink_f3d_layerOpaque),
+	gsSPEndDisplayList(),
+};
+

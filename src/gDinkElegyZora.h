@@ -1,0 +1,51 @@
+#ifndef GDINKELEGYZORA_H
+#define GDINKELEGYZORA_H
+
+#include "ultra64.h"
+#include "global.h"
+
+extern u64 gDinkElegyZora_object_torch2Tex_0041C0_rgba16_png_001_rgba16[];
+extern u64 gDinkElegyZora_tex_00EEF8_rgba16_png_001_rgba16[];
+extern u64 gDinkElegyZora_tex_00F2F8_rgba16_png_001_rgba16[];
+extern u64 gDinkElegyZora_tex_00ECF8_rgba16_png_001_rgba16[];
+extern u64 gDinkElegyZora_tex_00EAF8_rgba16_png_001_rgba16[];
+extern u64 gDinkElegyZora_tex_00E8F8_rgba16_png_001_ci8[];
+extern u64 gDinkElegyZora_tex_00E8F8_rgba16_png_001_pal_rgba16[];
+extern u64 gDinkElegyZora_object_torch2Tex_0043C0_ia16_ia16[];
+extern Vtx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_vtx_cull[8];
+extern Vtx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_vtx_0[48];
+extern Gfx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_tri_0[];
+extern Vtx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_vtx_1[1009];
+extern Gfx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_tri_1[];
+extern Vtx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_vtx_2[101];
+extern Gfx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_tri_2[];
+extern Vtx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_vtx_3[138];
+extern Gfx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_tri_3[];
+extern Vtx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_vtx_4[42];
+extern Gfx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_tri_4[];
+extern Vtx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_vtx_5[46];
+extern Gfx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_tri_5[];
+extern Vtx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_vtx_6[72];
+extern Gfx gDinkElegyZora_gDinkElegyZora_mesh_layer_Opaque_tri_6[];
+extern Vtx gDinkElegyZora_gDinkElegyZora_mesh_layer_Transparent_vtx_cull[8];
+extern Vtx gDinkElegyZora_gDinkElegyZora_mesh_layer_Transparent_vtx_0[27];
+extern Gfx gDinkElegyZora_gDinkElegyZora_mesh_layer_Transparent_tri_0[];
+extern Gfx mat_gDinkElegyZora_Dink_NOCULL_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkElegyZora_Dink_NOCULL_f3d_layerOpaque[];
+extern Gfx mat_gDinkElegyZora_Dink_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkElegyZora_Dink_f3d_layerOpaque[];
+extern Gfx mat_gDinkElegyZora_guitar2_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkElegyZora_guitar2_f3d_layerOpaque[];
+extern Gfx mat_gDinkElegyZora_guitar1_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkElegyZora_guitar1_f3d_layerOpaque[];
+extern Gfx mat_gDinkElegyZora_guitar3_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkElegyZora_guitar3_f3d_layerOpaque[];
+extern Gfx mat_gDinkElegyZora_guitar4_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkElegyZora_guitar4_f3d_layerOpaque[];
+extern Gfx mat_gDinkElegyZora_guitar5_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkElegyZora_guitar5_f3d_layerOpaque[];
+extern Gfx mat_gDinkElegyZora_DinkEyes2_f3d_layerTransparent[];
+extern Gfx mat_revert_gDinkElegyZora_DinkEyes2_f3d_layerTransparent[];
+extern Gfx gDinkElegyZora[];
+
+#endif

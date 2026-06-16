@@ -1,0 +1,104 @@
+#include "gDinkHookChain.h"
+
+u64 gDinkHookChain_hookshot_chain_link_rgba16_png_001_rgba16[] = {
+	0x0000000008420842, 0x1084084208420842, 0x0842084208420000, 0x0000000000000000, 0x0000000000000000, 0x0000000000000000, 0x0000000000000000, 0x0000000000000000, 
+	0x0000000000000000, 0x0000000000000000, 0x0000000000000000, 0x0000000000000000, 0x0000000000000000, 0x0000000000000000, 0x0000000000000000, 0x0000000000000000, 
+	0x0000000000000000, 0x0000000000000000, 0x0000000000000000, 0x0000000000000000, 0x0000000000000000, 0x08422108318c294a, 0x294a294a318c318c, 0x1084084200000000, 
+	0x294a4a5263188420, 0xbdeed6b4d6b4c630, 0xc630bdeeb5acad6a, 0x9ce67bde4a520842, 0x318c4a525ad66318, 0x8421ad6bc631e739, 0xe739ef7bef7bdef7, 0xc6308c62739c294a, 
+	0x294a294a318d4211, 0x5295631994a59ce7, 0x9ce7d6b5ffffffff, 0xf7bdd6b5739c39ce, 0x18c6108410851085, 0x1085108510852109, 0x210939cf739dce73, 0xffffef7bad6a39ce, 
+	0x0842000100010843, 0x1085108510851085, 0x10851085294b6319, 0xce73f7bdef7b39ce, 0x0842000100011085, 0x210918c708420842, 0x08420000084318c7, 0x5ad7d6b5ef7b5ad6, 
+	0x084200010001294b, 0x4211210808420000, 0x0000000000001085, 0x318d94a5e7396b5a, 0x0842000108435ad7, 0x6b5b4a52294a0000, 0x0000000000000843, 0x1085739ddef76b5a, 
+	0x0842000118c7739d, 0x6b5b4a52294a0842, 0x0842000000000001, 0x10856319d6b56b5a, 0x0842000121097bdf, 0x6b5b4a52318c0842, 0x0842000000000001, 0x1085739dce736318, 
+	0x0842000121097bdf, 0x6b5b4a52318c1084, 0x1084000000000001, 0x10856b5bc6316318, 0x0842000121097bdf, 0x6b5b4a52318c1084, 0x1084000000000001, 0x10856b5bc6316318, 
+	0x0842000121097bdf, 0x6b5b52944a521084, 0x1084000008420001, 0x10856b5bbdef6b5a, 0x0842000121097bdf, 0x6b5b52944a521084, 0x1084000008420001, 0x10856b5bbdef6b5a, 
+	0x08420001294b7bdf, 0x6b5b5ad652941084, 0x1084000000000001, 0x08436b5bce736318, 0x10840001294b8421, 0x739d63185ad61084, 0x1084000000000001, 0x00016b5bc6316318, 
+	0x10840001294b8421, 0x842163185ad618c6, 0x18c6000000000001, 0x08435ad7a5295294, 0x1084000121098c63, 0x8c6363185ad62108, 0x2108000000000001, 0x084352958c635ad6, 
+	0x1084000121098c63, 0x9ce76b5a63182108, 0x2108084208420001, 0x08434a5384215294, 0x18c6000121097bdf, 0xad6b739c6318294a, 0x294a084208420843, 0x08434a537bdf4a52, 
+	0x18c6000118c76b5b, 0xb5ad8421739c4a52, 0x4a5218c610850843, 0x10855ad77bdf4210, 0x210808431085318d, 0x94a59ce77bdf5ad7, 0x5ad74a53318d1085, 0x21095ad76319318c, 
+	0x210818c608431085, 0x318d5ad7739d739d, 0x739d63194211294b, 0x39cf4a534a52294a, 0x210818c610851085, 0x108518c72109318d, 0x318d318d318d318d, 0x39cf318d318c2108, 
+	0x210818c610840842, 0x108518c718c72109, 0x2109294b294b318d, 0x294a2108294a18c6, 0x0842108410840842, 0x2108210821082108, 0x21082108294a2108, 0x1084108421081084, 
+	
+};
+
+Vtx gDinkHookChain_gDinkHookChain_mesh_layer_Opaque_vtx_cull[8] = {
+	{{ {-100, -100, 0}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {-100, -100, 100}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {-100, 100, 100}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {-100, 100, 0}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {100, -100, 0}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {100, -100, 100}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {100, 100, 100}, 0, {0, 0}, {0, 0, 0, 0} }},
+	{{ {100, 100, 0}, 0, {0, 0}, {0, 0, 0, 0} }},
+};
+
+Vtx gDinkHookChain_gDinkHookChain_mesh_layer_Opaque_vtx_0[24] = {
+	{{ {0, 100, 67}, 0, {0, -19456}, {255, 255, 255, 255} }},
+	{{ {0, -100, 100}, 0, {512, 1024}, {255, 255, 255, 255} }},
+	{{ {0, 100, 100}, 0, {0, 1024}, {255, 255, 255, 255} }},
+	{{ {0, -100, 67}, 0, {512, -19456}, {255, 255, 255, 255} }},
+	{{ {-100, 0, 67}, 0, {512, 2048}, {255, 255, 255, 255} }},
+	{{ {100, 0, 100}, 0, {0, -23552}, {255, 255, 255, 255} }},
+	{{ {100, 0, 67}, 0, {0, 2048}, {255, 255, 255, 255} }},
+	{{ {-100, 0, 100}, 0, {512, -23552}, {255, 255, 255, 255} }},
+	{{ {0, 100, 33}, 0, {0, -19456}, {255, 255, 255, 255} }},
+	{{ {0, -100, 67}, 0, {512, 1024}, {255, 255, 255, 255} }},
+	{{ {0, 100, 67}, 0, {0, 1024}, {255, 255, 255, 255} }},
+	{{ {0, -100, 33}, 0, {512, -19456}, {255, 255, 255, 255} }},
+	{{ {-100, 0, 33}, 0, {512, 2048}, {255, 255, 255, 255} }},
+	{{ {100, 0, 67}, 0, {0, -23552}, {255, 255, 255, 255} }},
+	{{ {100, 0, 33}, 0, {0, 2048}, {255, 255, 255, 255} }},
+	{{ {-100, 0, 67}, 0, {512, -23552}, {255, 255, 255, 255} }},
+	{{ {0, 100, 0}, 0, {0, -19456}, {255, 255, 255, 255} }},
+	{{ {0, -100, 33}, 0, {512, 1024}, {255, 255, 255, 255} }},
+	{{ {0, 100, 33}, 0, {0, 1024}, {255, 255, 255, 255} }},
+	{{ {0, -100, 0}, 0, {512, -19456}, {255, 255, 255, 255} }},
+	{{ {-100, 0, 0}, 0, {512, 2048}, {255, 255, 255, 255} }},
+	{{ {100, 0, 33}, 0, {0, -23552}, {255, 255, 255, 255} }},
+	{{ {100, 0, 0}, 0, {0, 2048}, {255, 255, 255, 255} }},
+	{{ {-100, 0, 33}, 0, {512, -23552}, {255, 255, 255, 255} }},
+};
+
+Gfx gDinkHookChain_gDinkHookChain_mesh_layer_Opaque_tri_0[] = {
+	gsSPVertex(gDinkHookChain_gDinkHookChain_mesh_layer_Opaque_vtx_0 + 0, 24, 0),
+	gsSP2Triangles(0, 1, 2, 0, 0, 3, 1, 0),
+	gsSP2Triangles(4, 5, 6, 0, 4, 7, 5, 0),
+	gsSP2Triangles(8, 9, 10, 0, 8, 11, 9, 0),
+	gsSP2Triangles(12, 13, 14, 0, 12, 15, 13, 0),
+	gsSP2Triangles(16, 17, 18, 0, 16, 19, 17, 0),
+	gsSP2Triangles(20, 21, 22, 0, 20, 23, 21, 0),
+	gsSPEndDisplayList(),
+};
+
+Gfx mat_gDinkHookChain_f3dlite_material_004_layerOpaque[] = {
+	gsSPLoadGeometryMode(G_FOG | G_SHADING_SMOOTH | G_ZBUFFER | G_SHADE),
+	gsDPPipeSync(),
+	gsDPSetCombineLERP(TEXEL0, 0, PRIMITIVE, 0, 0, 0, 0, TEXEL0, 0, 0, 0, COMBINED, 0, 0, 0, COMBINED),
+	gsSPSetOtherMode(G_SETOTHERMODE_H, 4, 20, G_TC_FILT | G_CK_NONE | G_TT_NONE | G_CYC_2CYCLE | G_TF_BILERP | G_TP_PERSP | G_TD_CLAMP | G_AD_NOISE | G_TL_TILE | G_PM_NPRIMITIVE | G_CD_MAGICSQ),
+	gsSPSetOtherMode(G_SETOTHERMODE_L, 0, 32, G_RM_AA_ZB_TEX_EDGE2 | G_RM_FOG_SHADE_A | G_ZS_PIXEL | G_AC_NONE),
+	gsSPTexture(65535, 65535, 0, 0, 1),
+	gsDPSetPrimColor(0, 0, 255, 255, 255, 255),
+	gsDPSetTextureImage(G_IM_FMT_RGBA, G_IM_SIZ_16b_LOAD_BLOCK, 1, gDinkHookChain_hookshot_chain_link_rgba16_png_001_rgba16),
+	gsDPSetTile(G_IM_FMT_RGBA, G_IM_SIZ_16b_LOAD_BLOCK, 0, 0, 7, 0, G_TX_WRAP | G_TX_NOMIRROR, 0, 0, G_TX_WRAP | G_TX_NOMIRROR, 0, 0),
+	gsDPLoadBlock(7, 0, 0, 511, 512),
+	gsDPSetTile(G_IM_FMT_RGBA, G_IM_SIZ_16b, 4, 0, 0, 0, G_TX_WRAP | G_TX_MIRROR, 5, 0, G_TX_WRAP | G_TX_MIRROR, 4, 0),
+	gsDPSetTileSize(0, 0, 0, 60, 124),
+	gsSPEndDisplayList(),
+};
+
+Gfx mat_revert_gDinkHookChain_f3dlite_material_004_layerOpaque[] = {
+	gsDPPipeSync(),
+	gsSPSetOtherMode(G_SETOTHERMODE_L, 0, 32, G_ZS_PIXEL | G_RM_AA_ZB_OPA_SURF | G_AC_NONE | G_RM_AA_ZB_OPA_SURF2),
+	gsSPEndDisplayList(),
+};
+
+Gfx gDinkHookChain[] = {
+	gsSPClearGeometryMode(G_LIGHTING),
+	gsSPVertex(gDinkHookChain_gDinkHookChain_mesh_layer_Opaque_vtx_cull + 0, 8, 0),
+	gsSPSetGeometryMode(G_LIGHTING),
+	gsSPCullDisplayList(0, 7),
+	gsSPDisplayList(mat_gDinkHookChain_f3dlite_material_004_layerOpaque),
+	gsSPDisplayList(gDinkHookChain_gDinkHookChain_mesh_layer_Opaque_tri_0),
+	gsSPDisplayList(mat_revert_gDinkHookChain_f3dlite_material_004_layerOpaque),
+	gsSPEndDisplayList(),
+};
+

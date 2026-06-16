@@ -1,0 +1,20 @@
+#ifndef GDINKMASKBAKURETU1_H
+#define GDINKMASKBAKURETU1_H
+
+#include "ultra64.h"
+#include "global.h"
+
+extern u64 gDinkMaskBakuretu1_object_torch2Tex_0041C0_rgba16_png_001_rgba16[];
+extern u64 gDinkMaskBakuretu1_tex_0007B0_i8_png_002_i8[];
+extern Vtx gDinkMaskBakuretu1_gDinkMaskBakuretu1_mesh_layer_Opaque_vtx_cull[8];
+extern Vtx gDinkMaskBakuretu1_gDinkMaskBakuretu1_mesh_layer_Opaque_vtx_0[143];
+extern Gfx gDinkMaskBakuretu1_gDinkMaskBakuretu1_mesh_layer_Opaque_tri_0[];
+extern Vtx gDinkMaskBakuretu1_gDinkMaskBakuretu1_mesh_layer_Opaque_vtx_1[6];
+extern Gfx gDinkMaskBakuretu1_gDinkMaskBakuretu1_mesh_layer_Opaque_tri_1[];
+extern Gfx mat_gDinkMaskBakuretu1_Dink_NOCULL_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkMaskBakuretu1_Dink_NOCULL_f3d_layerOpaque[];
+extern Gfx mat_gDinkMaskBakuretu1_f3dlite_material_003_layerOpaque[];
+extern Gfx mat_revert_gDinkMaskBakuretu1_f3dlite_material_003_layerOpaque[];
+extern Gfx gDinkMaskBakuretu1[];
+
+#endif

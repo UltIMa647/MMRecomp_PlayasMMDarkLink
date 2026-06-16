@@ -1,0 +1,15 @@
+#ifndef GDINKNUTSFLOWERPARTICLE_H
+#define GDINKNUTSFLOWERPARTICLE_H
+
+#include "ultra64.h"
+#include "global.h"
+
+extern u64 gDinkNutsFlowerParticle_object_torch2Tex_0041C0_rgba16_png_001_rgba16[];
+extern Vtx gDinkNutsFlowerParticle_gDinkNutsFlowerParticle_mesh_layer_Opaque_vtx_cull[8];
+extern Vtx gDinkNutsFlowerParticle_gDinkNutsFlowerParticle_mesh_layer_Opaque_vtx_0[15];
+extern Gfx gDinkNutsFlowerParticle_gDinkNutsFlowerParticle_mesh_layer_Opaque_tri_0[];
+extern Gfx mat_gDinkNutsFlowerParticle_Dink_ZZENV_NOCULL_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkNutsFlowerParticle_Dink_ZZENV_NOCULL_f3d_layerOpaque[];
+extern Gfx gDinkNutsFlowerParticle[];
+
+#endif

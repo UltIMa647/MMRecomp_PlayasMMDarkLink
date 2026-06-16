@@ -1,0 +1,36 @@
+#ifndef GDINKZORAGUITAR_H
+#define GDINKZORAGUITAR_H
+
+#include "ultra64.h"
+#include "global.h"
+
+extern u64 gDinkZoraGuitar_tex_00F2F8_rgba16_png_001_rgba16[];
+extern u64 gDinkZoraGuitar_tex_00EEF8_rgba16_png_001_rgba16[];
+extern u64 gDinkZoraGuitar_tex_00ECF8_rgba16_png_001_rgba16[];
+extern u64 gDinkZoraGuitar_tex_00EAF8_rgba16_png_001_rgba16[];
+extern u64 gDinkZoraGuitar_tex_00E8F8_rgba16_png_001_ci8[];
+extern u64 gDinkZoraGuitar_tex_00E8F8_rgba16_png_001_pal_rgba16[];
+extern Vtx gDinkZoraGuitar_gDinkZoraGuitar_mesh_layer_Opaque_vtx_cull[8];
+extern Vtx gDinkZoraGuitar_gDinkZoraGuitar_mesh_layer_Opaque_vtx_0[108];
+extern Gfx gDinkZoraGuitar_gDinkZoraGuitar_mesh_layer_Opaque_tri_0[];
+extern Vtx gDinkZoraGuitar_gDinkZoraGuitar_mesh_layer_Opaque_vtx_1[101];
+extern Gfx gDinkZoraGuitar_gDinkZoraGuitar_mesh_layer_Opaque_tri_1[];
+extern Vtx gDinkZoraGuitar_gDinkZoraGuitar_mesh_layer_Opaque_vtx_2[41];
+extern Gfx gDinkZoraGuitar_gDinkZoraGuitar_mesh_layer_Opaque_tri_2[];
+extern Vtx gDinkZoraGuitar_gDinkZoraGuitar_mesh_layer_Opaque_vtx_3[47];
+extern Gfx gDinkZoraGuitar_gDinkZoraGuitar_mesh_layer_Opaque_tri_3[];
+extern Vtx gDinkZoraGuitar_gDinkZoraGuitar_mesh_layer_Opaque_vtx_4[72];
+extern Gfx gDinkZoraGuitar_gDinkZoraGuitar_mesh_layer_Opaque_tri_4[];
+extern Gfx mat_gDinkZoraGuitar_f3dlite_material_045_layerOpaque[];
+extern Gfx mat_revert_gDinkZoraGuitar_f3dlite_material_045_layerOpaque[];
+extern Gfx mat_gDinkZoraGuitar_f3dlite_material_046_layerOpaque[];
+extern Gfx mat_revert_gDinkZoraGuitar_f3dlite_material_046_layerOpaque[];
+extern Gfx mat_gDinkZoraGuitar_f3dlite_material_088_layerOpaque[];
+extern Gfx mat_revert_gDinkZoraGuitar_f3dlite_material_088_layerOpaque[];
+extern Gfx mat_gDinkZoraGuitar_f3dlite_material_089_layerOpaque[];
+extern Gfx mat_revert_gDinkZoraGuitar_f3dlite_material_089_layerOpaque[];
+extern Gfx mat_gDinkZoraGuitar_f3dlite_material_090_layerOpaque[];
+extern Gfx mat_revert_gDinkZoraGuitar_f3dlite_material_090_layerOpaque[];
+extern Gfx gDinkZoraGuitar[];
+
+#endif

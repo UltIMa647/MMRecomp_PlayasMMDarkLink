@@ -1,0 +1,20 @@
+#ifndef GDINKZORAMAGICBARRIER_H
+#define GDINKZORAMAGICBARRIER_H
+
+#include "ultra64.h"
+#include "global.h"
+
+extern u64 gDinkZoraMagicBarrier_tex_012260_i8_png_001_i8[];
+extern u64 gDinkZoraMagicBarrier_tex_011A60_i8_png_001_i8[];
+extern Vtx gDinkZoraMagicBarrier_gDinkZoraMagicBarrier_mesh_layer_Opaque_vtx_cull[8];
+extern Vtx gDinkZoraMagicBarrier_gDinkZoraMagicBarrier_mesh_layer_Opaque_vtx_0[133];
+extern Gfx gDinkZoraMagicBarrier_gDinkZoraMagicBarrier_mesh_layer_Opaque_tri_0[];
+extern Vtx gDinkZoraMagicBarrier_gDinkZoraMagicBarrier_mesh_layer_Opaque_vtx_1[140];
+extern Gfx gDinkZoraMagicBarrier_gDinkZoraMagicBarrier_mesh_layer_Opaque_tri_1[];
+extern Gfx mat_gDinkZoraMagicBarrier_f3dlite_material_026_layerOpaque[];
+extern Gfx mat_revert_gDinkZoraMagicBarrier_f3dlite_material_026_layerOpaque[];
+extern Gfx mat_gDinkZoraMagicBarrier_f3dlite_material_027_layerOpaque[];
+extern Gfx mat_revert_gDinkZoraMagicBarrier_f3dlite_material_027_layerOpaque[];
+extern Gfx gDinkZoraMagicBarrier[];
+
+#endif

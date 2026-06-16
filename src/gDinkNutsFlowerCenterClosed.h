@@ -1,0 +1,15 @@
+#ifndef GDINKNUTSFLOWERCENTERCLOSED_H
+#define GDINKNUTSFLOWERCENTERCLOSED_H
+
+#include "ultra64.h"
+#include "global.h"
+
+extern u64 gDinkNutsFlowerCenterClosed_object_torch2Tex_0041C0_rgba16_png_001_rgba16[];
+extern Vtx gDinkNutsFlowerCenterClosed_gDinkNutsFlowerCenterClosed_mesh_layer_Opaque_vtx_cull[8];
+extern Vtx gDinkNutsFlowerCenterClosed_gDinkNutsFlowerCenterClosed_mesh_layer_Opaque_vtx_0[20];
+extern Gfx gDinkNutsFlowerCenterClosed_gDinkNutsFlowerCenterClosed_mesh_layer_Opaque_tri_0[];
+extern Gfx mat_gDinkNutsFlowerCenterClosed_Dink_NOCULL_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkNutsFlowerCenterClosed_Dink_NOCULL_f3d_layerOpaque[];
+extern Gfx gDinkNutsFlowerCenterClosed[];
+
+#endif

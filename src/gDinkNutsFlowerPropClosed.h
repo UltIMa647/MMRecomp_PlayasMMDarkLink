@@ -1,0 +1,15 @@
+#ifndef GDINKNUTSFLOWERPROPCLOSED_H
+#define GDINKNUTSFLOWERPROPCLOSED_H
+
+#include "ultra64.h"
+#include "global.h"
+
+extern u64 gDinkNutsFlowerPropClosed_object_torch2Tex_0041C0_rgba16_png_001_rgba16[];
+extern Vtx gDinkNutsFlowerPropClosed_gDinkNutsFlowerPropClosed_mesh_layer_Opaque_vtx_cull[8];
+extern Vtx gDinkNutsFlowerPropClosed_gDinkNutsFlowerPropClosed_mesh_layer_Opaque_vtx_0[64];
+extern Gfx gDinkNutsFlowerPropClosed_gDinkNutsFlowerPropClosed_mesh_layer_Opaque_tri_0[];
+extern Gfx mat_gDinkNutsFlowerPropClosed_Dink_ZZENV_NOCULL_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkNutsFlowerPropClosed_Dink_ZZENV_NOCULL_f3d_layerOpaque[];
+extern Gfx gDinkNutsFlowerPropClosed[];
+
+#endif

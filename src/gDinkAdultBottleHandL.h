@@ -1,0 +1,14 @@
+#ifndef GDINKADULTBOTTLEHANDL_H
+#define GDINKADULTBOTTLEHANDL_H
+
+#include "ultra64.h"
+
+extern u64 gDinkAdultBottleHandL_object_torch2Tex_0041C0_rgba16_png_001_rgba16[];
+extern Vtx gDinkAdultBottleHandL_gDinkAdultBottleHandL_mesh_layer_Opaque_vtx_cull[8];
+extern Vtx gDinkAdultBottleHandL_gDinkAdultBottleHandL_mesh_layer_Opaque_vtx_0[98];
+extern Gfx gDinkAdultBottleHandL_gDinkAdultBottleHandL_mesh_layer_Opaque_tri_0[];
+extern Gfx mat_gDinkAdultBottleHandL_Dink_NOCULL_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkAdultBottleHandL_Dink_NOCULL_f3d_layerOpaque[];
+extern Gfx gDinkAdultBottleHandL[];
+
+#endif

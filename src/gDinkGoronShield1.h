@@ -1,0 +1,15 @@
+#ifndef GDINKGORONSHIELD1_H
+#define GDINKGORONSHIELD1_H
+
+#include "ultra64.h"
+#include "global.h"
+
+extern u64 gDinkGoronShield1_object_torch2Tex_0041C0_rgba16_png_001_rgba16[];
+extern Vtx gDinkGoronShield1_gDinkGoronShield1_mesh_layer_Opaque_vtx_cull[8];
+extern Vtx gDinkGoronShield1_gDinkGoronShield1_mesh_layer_Opaque_vtx_0[250];
+extern Gfx gDinkGoronShield1_gDinkGoronShield1_mesh_layer_Opaque_tri_0[];
+extern Gfx mat_gDinkGoronShield1_Dink_f3d_layerOpaque[];
+extern Gfx mat_revert_gDinkGoronShield1_Dink_f3d_layerOpaque[];
+extern Gfx gDinkGoronShield1[];
+
+#endif
